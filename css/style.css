@@ -1,0 +1,981 @@
+    /* ======================it is using in all sections========== */
+    * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+
+    img {
+        width: 100%;
+        display: block;
+    }
+    body {
+        font-family: Exo, sans-serif;
+    }
+
+    .container {
+        width: 80%;
+        margin: auto;
+        background-color: red;
+    }
+
+    .float-left {
+        float: left;
+    }
+
+    .float-right {
+        float: right;
+    }
+
+    .clear {
+        clear: both;
+    }
+    h2 span ,h1 span
+    {
+        color: #7F22FE;
+    }
+    /* ==================end================================== */
+    /* ==============start section fixed======================= */
+    #section-fixed {
+        background-color:#F5F3FF;
+        height: 85px;
+    }
+
+    .part1 {
+        background-color:#F5F3FF;
+        padding-block: 30px;
+        height: 78px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+    }
+
+    .text {
+        font-size: 25px;
+        font-weight: 700;
+        color: #333;
+        transform: translateY(-5px);
+    }
+
+    .address {
+        transition: all 1s;
+        margin-bottom: 30px;
+        position: relative;
+    }
+
+    .address a {
+        position: relative;
+  display: inline-block; 
+  color: #333;
+  text-decoration: none;
+  margin-left: 30px;
+  font-weight: 500;
+  font-size: 17px;
+         
+    }
+   .address a:hover::after
+    {    content:"";
+  position:absolute;
+  left:0; bottom:-6px;
+  height:2px; width:0;
+  background:#7F22FE;
+  transition: width 5s ;
+    }
+ .address a:hover::after {
+  width: 100%;      
+}
+    .address .color
+    {
+        color: #7F22FE; }
+    .icons
+    {    transform: scale(2);
+        transform: translateY(-10px);
+    }
+    .icons i {
+        background-color: #8E51FF;
+        border: solid #8E51FF 3px;
+        border-radius: 5px;
+        margin-right: 10px;
+        color: white;
+        width: 35px;
+        height: 35px;
+        /* background-color: black; */
+        padding-top: 7PX;
+         transform: scale(1.2);
+    }
+
+    .address a:hover {
+        color: #7f22fe;
+    }
+
+    .address li {
+        float: left;
+        list-style: none;
+    }
+
+    /* ==================end section fixed ======================*/
+    /* ==================start section-one======================= */
+    #section1 {
+        padding-top: 100px;
+        height: 740px;
+       
+    }
+
+    .alll {
+        width: 50%;
+        position: relative;
+        border: #E1E3E7 3px solid;
+        border-radius: 10px;
+    }
+
+    .alll .imgg {
+        border: solid 19px white;
+          border-radius: 50px;
+    }
+
+    .alll .imgg img {
+        height: 500px;
+        border-radius: 20px;
+    }
+
+    .sec1-text {
+        width: 49%;
+    }
+
+    .off {
+        border: solid 3px #8E51FF;
+        background-color: #8E51FF;
+        color: #FFFFFF;
+        display: inline-block;
+        border-radius: 20px;
+        position: absolute;
+        top: 35px;
+        left: 35px;
+        padding-inline: 10px;
+        font-size: 14px;
+        font-weight: 700;
+        padding-block: 4px;
+    }
+
+    .sec1-text {
+        width: 44%;
+        height: 530px;
+        margin-left: 70px;
+    }
+
+    .sec1-text .all-three {
+        height: 30px;
+        padding: 5px 5px;
+    }
+
+    .two2,
+    .three3,
+    .twomoney,
+    .threemoney {
+        margin-left: 20px;
+    }
+
+    .onemoney {
+        font-size: 36px;
+        font-weight: 700;
+    }
+
+    .twomoney,
+    .threemoney {
+       
+        margin-top: 10px;
+    }
+
+    .twomoney {
+        text-decoration: line-through;
+        font-size: 24px;
+        font-weight: 400;
+    }
+
+    .threemoney {
+        border: solid 3px #FFE2E2;
+        background-color: #FFE2E2;
+        color: #E7000B;
+        border-radius: 9px;
+        padding: 0 7px;
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+    .sec1-text .all-three span {
+        font-size: 14px;
+        font-weight: 600;
+        border: solid 1px #8E51FF;
+        color: #FFFFFF;
+        border-radius: 20px;
+        padding: 5px 5px;
+        background-color: #A684FF;
+    }
+
+    .parr P {
+        font-size: 20px;
+        font-weight: 400;
+        color: 
+rgb(51, 51, 51);
+    }
+
+    .title1 {
+        /* background-color: red; */
+        font-size: 48px;
+        font-weight: 700;
+         transform: translateY(-10px);
+    }
+
+    
+
+    .title1,
+    .parr,
+    .money,
+    .orpay,
+    .butt,
+    .butt1 {
+        margin-top: 30px;
+    }
+
+    .butt img,
+    .butt1 img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .butt button,
+    .butt1 button {
+        width: 100%;
+        font-size: 18px;
+        font-weight: 600;
+        border-radius: 25px;
+        padding: 19px 150px;
+        background-color: #FFFFFF;
+
+    }
+
+    .butt button {
+        font-size: 18px;
+        font-weight: 600;
+        border: #8E51FF solid 1px;
+        background-color: #8E51FF;
+        color: white;
+        transition: transform 0.3s;
+
+    }
+
+    .butt1 button {
+        border: 1px solid #D1D5DC;
+        transition: transform 0.3s;
+    }
+
+    .textshop {
+        padding-left: 10px;
+        font: size 18px;
+        ;
+        font-weight: 700;
+    }
+
+    .butt1 button:hover {
+        transform: scalex(1.04);
+    }
+    .title1 span
+    {
+       color: #7F22FE;
+    }
+    .butt button:hover {
+        transform: scalex(1.04);
+    }
+    /* ===============end section1======================= */
+    /* ===============start section 2=========================== */
+    #section2
+    {
+        background-color:#F7F5FF;
+        height: 1360px;
+    }
+    #section2 .text2
+    {
+        text-align: center;
+        padding-block: 60px;
+    }
+    .brand {
+  font-size: 18px;
+  position:relative;
+
+}
+
+.brand img {
+  display: inline-block;  
+  width: 20px;
+  height: 20px;
+}
+
+.brand span {
+  position: static;      
+  display: inline-block;
+  margin-left: 8px;       
+  font-weight: 500;
+}
+
+   .text2 h2
+    {
+        font-size: 36px;
+        font-weight: 700;
+        padding-bottom: 30px;
+        padding-top: 30px;
+    }
+    .text2 p{
+        font-size: 20px;
+        font-weight: 400;
+    }
+    .table1
+    {
+        background-color: yellow;
+         border-collapse :collapse ;
+    }
+     .table1 table
+     {  padding: 30px;
+        border: solid 3px;
+        border-radius: 10px;
+        width: 100%;
+       
+        background-color:white;
+     }
+
+.table1 .deff
+{
+    color: #7008E7;
+    background-color: #EDE9FE;
+    
+}   
+table th
+{
+    padding: 30px;
+    font-size: 18px;
+    font-weight: 700;
+}
+table td
+{  padding: 20px;
+    text-align: center;
+   
+}
+th:first-child ,td:first-child
+{padding-right: 100px;
+    text-align: left;
+    position: relative;
+    font-size: 16px;
+    font-weight: 500;
+    
+}
+thead tr 
+{   
+    margin-top: 40px;
+}
+th.deff
+{
+    border-radius:  15px 15px 0 0;
+}
+ tr:last-child td.deff 
+{
+    border-radius: 0 0 15px 15px ;
+}
+td ,th
+{
+    border-bottom: solid 2px #ECEEF1 ;
+}
+.deff .imp 
+{     width:100px ;
+    background-color:#8E51FF ;
+    color:#FFFFFF ;
+    border: solid 2px;
+    border-radius: 15PX;
+    font-size:14px ;
+    font-weight:600;
+    text-align: center;
+    margin-left: 30px;
+    padding-block: 5px;
+
+}
+.no 
+{
+     border-bottom: solid 2px white;
+}
+.parr
+{
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 0px;
+    transform:translateY(-20px);
+}
+.endtext{
+    width: 35%;
+    height: 70px;
+    margin: auto;
+    margin-top: 70px;
+    background-color: #FFFFFF;
+    border-radius:  15px ;
+    color: #00A63E;
+    border: 1px solid #EBECF0 ;
+}
+.endtext i
+{
+   
+     width: 100px;
+
+}
+.winner
+{       
+    padding-top: 10px;
+    padding-bottom: 10px;
+    transform: translateY(-15px);
+}
+.alllogoo
+{
+    padding:20px
+}
+td.qwe
+{
+    font-size:18px ;
+    font-weight:700 ;
+}
+td.col{
+    font-size: 20;
+    font-weight:600;
+}
+td.ccc
+{
+    font-size:24px ;
+    font-weight:700 ;
+}
+td.aaa
+{
+    color: oklch(0.646 0.222 41.116);
+}
+.ddd
+{
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+.fff 
+{
+    margin-left: 10px;
+}
+.eee{
+    transform: translateX(15px);
+}
+.oop
+{ 
+    font-size:16px ;
+    font-weight:800 ;
+}
+.half-yellow {
+  position: relative;
+  color: #c0c4d0;;
+}
+
+.half-yellow::before {
+  content: "";   
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 50%;        
+  overflow: hidden;
+  color: #FFD43B;
+  transform: translateY(-13px);    
+}
+
+/* ======end section2 ====*/
+/* =======start section3 */
+#section3
+{
+    min-height: 1550px;
+  background-color:#FFFFFF ;
+}
+.container
+{ overflow: visible; 
+    background-color: rgb(22, 22, 145);
+}
+.section3-text
+{  background-color: white;
+    text-align: center; 
+   margin-block: 70px ;
+}
+.text31{
+    font-size:24px ;
+    font-weight:700 ;
+    margin-bottom: 10px;
+}
+.text32
+{
+    font-size:20px ;
+    font-weight:400 ;
+}
+.startt
+{  position: sticky; 
+  top: 0px;      
+  float: left;
+    text-align: center;
+    height: 492px;
+    width: 30%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    padding: 32px;
+  border: 1px solid #E5E7EB;
+}
+
+.s1{
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.icon-start i
+{
+    height: 20px   ;
+    margin-bottom: 8px;
+}
+.s2
+{
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 32px;
+}
+.s3{
+    height: 164px;
+}
+.ss31
+{
+    font-size: 16px;
+    font-weight: 400;
+    margin-right: 15px;
+     margin-top: 2px;
+}
+.ss32
+{
+    width: 65%;
+    height: 12px;
+    background-color: #E5E7EB;
+    margin-right: 12px;
+    margin-top:9px;
+    border-radius: 10px;
+}
+.ss321
+{ text-align: left;
+    width: 78%;
+    height: 12px;
+    background-color: #F0B100;
+    border-radius: 10px;
+}
+.ss321-5 { width: 78%; }
+.ss321-4 { width: 15%; }
+.ss321-3 { width: 5%; }
+.ss321-2 { width: 1.5%; }
+.ss321-1 { width: 0.5%; }
+
+.sss
+{
+    font-size: 16px;
+    font-weight:400 ;
+    margin-top: 5px;
+}
+.ss3{
+    margin-bottom: 14px;
+}
+.r{
+    height: 52px;
+    margin-top: 40px;
+     position: relative;
+     border-top: solid 2px #E5E7EB; 
+      
+}
+.r1{
+    width: 45%; height: 52px;
+    margin-left: 10px;
+    padding-top: 25px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.r2{  height: 52px;
+    width: 45%;  
+      padding-top: 25px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    
+}
+.r11
+{
+font-size: 24px;
+font-weight:700;
+}
+.r12
+{ font-size: 14px;
+    font-weight: 400;
+    color: #291000;
+}
+.carddd
+{  width: 65%;
+    height: 270px;
+    margin-left: 50px;
+    background-color:white;
+    border-radius: 15px;
+    padding: 32px;
+    border: solid 2px  #E5E7EB;
+    margin-bottom: 25px;
+}
+.cardd1{
+    width: 100%;
+    height: 76px;
+    margin-bottom: 24px; 
+}
+.card111
+{    
+    width: 100%;
+   
+}
+.imgcard{
+    width: 56px;
+    height: 56px;
+}
+.imgcard img{
+    width: 100%;
+    border-radius: 50%;
+}
+.cardtext{
+    padding-left: 16px;
+}
+.end111
+{
+    font-size:12px ;
+    font-weight:600 ;
+    color:#740EC0 ;
+    background-color:#EDE9FE ;
+    border-radius: 10px;
+    padding: 4px 12px ;
+}
+.end222
+{
+    font-size:14px ;
+    font-weight:400 ;
+    color: rgb(51, 51, 51);
+    margin-top: 6px ;
+
+}
+.cardtext .tt1
+{ font-size:18px ;
+  font-weight:700 ;
+  color: #333;
+}
+.cardtext .tt2
+{  padding-block: 6px ;
+    color: rgb(51, 51, 51);
+    font-size:16px ;
+    font-weight: 16px;
+}
+.tt1 span
+{  padding-left: 2px;
+    font-size:14px ;
+    font-weight:400 ;
+    color: #333;
+}
+.card-par
+{
+    font-size:20px ;
+    font-weight:400;
+    color: rgb(51, 51, 51);
+} 
+.button21{
+    transform: translatey(1340px);
+}
+.button21 button
+{     margin-left:400px;
+      padding: 20px 45px;
+      border-radius: 30px;
+      border: solid 1px #7F22FE ;
+      background-color:#7F22FE ;
+      color: white;
+      font-size:17px ;
+      font-family:600 ;
+      transition:all 1s ;
+}
+.button21 button:hover
+{
+    background-color: white;
+    color: #7F22FE ;
+    b
+}
+
+/* ==== section3 end=== */
+/* ===section4 start=== */
+#section4
+{
+    background-color: #F7F5FF;
+    height: 800px;
+}
+.container{
+    width: 80%;
+    background-color: #F7F5FF;
+   
+}
+.text-section4
+{
+    text-align: center;
+    padding-block:70px
+}
+.text-section4 h2
+{
+    font-size: 36px;
+    font-weight: 700;
+    padding-bottom: 10px;
+}
+.text-section4 p
+{
+    font-size: 20px;
+    font-weight: 400;
+}
+.card 
+{  
+    width:23.1%;
+    border: 3px solid #E5E7EB;
+    border-radius: 15px;
+    position:relative;
+    margin-right: 23px;
+    background-color: white;
+}
+.card img
+{
+    width: 98%; 
+    height: 225px;
+    padding: 18px;
+    border-radius: 30px;
+    transition:all 1s;
+}
+.spec
+{
+    margin-left: 15px;
+}
+.spec span
+{
+    border-radius: 30px;
+    background-color:#00BBA7;
+   position: absolute;
+   top: 0;
+   left: 0;
+   margin: 30px;
+   padding: 7px;
+   color: white;
+} 
+.spec h3
+{
+    font-size: 20px;
+    font-weight: 700;
+    margin-block: 10px ;
+}
+.spec .mar
+{
+  margin-right: 5px; 
+}
+.spec .tion 
+{
+    font-size:24px ;
+    font-weight:700 ;
+    margin-bottom: 50px;
+    display: inline-block;
+     margin-top: 20PX;
+
+}
+.spec button
+{
+    border-radius: 15px ;
+    background-color: #8E51FF;
+    color: white;
+    padding: 10px 15PX;  
+    float: right;
+   margin-right: 20px;
+   margin-top: 20PX;
+     border: #8E51FF solid 1px;
+     font-size: 16PX;
+     font-weight: 400;
+}
+ span.one1 
+{
+background-color: #00C951;
+}
+span.two2
+{
+background-color: #00B8DB;
+}
+span.three3
+{
+background-color: #FF6900;
+}
+.endend 
+{
+    text-align: center;
+}
+.endend button 
+{
+    margin: 60px;
+    font-size:16px ;
+    font-weight: 600;
+    padding: 20px 28px;
+    border-radius: 30px;
+    color: #7F22FE;
+    background-color: #F7F5FF;
+    border: solid 2px  #7F22FE ;
+   transition: all 1s ;
+}
+.endend button:hover
+{
+      color:  #F7F5FF ;
+    background-color:  #7F22FE;
+}
+.card img:hover
+{
+    transform: scale(1.05);
+}
+/* =========section 4 end========== */
+/* =============section 5 start=======  */
+ #section5 
+{
+    background-color: #101828;
+    height: 400px ;
+}
+.container1 
+{   width: 80%; 
+    margin: auto;
+    background-color: transparent;
+    color: white    ;
+}
+.all11
+{
+    padding-bottom: 35px;
+}
+.iv1{ 
+      margin-top: 30px;
+      padding-top: 30px;
+      width: 25%;
+     
+      
+}
+.iconss
+{
+    background-color: #7F22FE;
+    padding-right: 10px;
+    padding-block: 5px;
+    border: 1px solid   #7F22FE;
+    border-radius: 5px;
+      font-size: 18px;
+
+}
+.ddd
+{
+    padding-top: 10px;
+    margin-left: 7px;
+    float: left;
+}
+.a3
+{
+    text-align: left; 
+    height: 50px;    
+}
+.a22
+{   
+    padding-block: 20px;
+    font-size: 16px;
+    font-weight: 400;
+}
+.a33 {
+  display: inline-block;     
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  margin-right: 12px;
+  text-align: center;              
+  padding: 4px;
+   background-color: #414752;
+  /* margin: 10px; */
+   transition: all 0.5s;
+}
+.a33 i {
+  font-size: 15px;
+  color: #ffff;
+ background-color: #414752;
+  margin: 0;
+  padding-top: 4px;
+    transition: all 0.5s;
+ 
+}
+.twotwo
+{
+    margin-top: 10px;
+}
+.twotwo .onetwo 
+{
+
+    /* background-color: green; */
+    padding-top: 60px;
+    padding-bottom: 20px;
+    font-size:18px ;
+    font-weight:600 ;
+}
+.twotwo .twotext p
+{
+  padding-block: 4px;
+ color: #B3BDC9;;
+ font-size:16px ;
+ font-weight:400 ;
+ transition:all 0.5s;
+}
+.twotwo 
+{ 
+    margin-left: 40px;
+    margin-right: 80px;
+}
+.endtask1
+{           padding-top: 10PX;
+     /* background-color: yellow; */
+     height: 100PX;
+     border-top: solid 1px white;
+     padding-top: 40px;
+
+}
+.endtask-imgg .imgg1
+{  
+    width: 80px;
+    float: right; 
+   display:inline-block; 
+    margin: 10px;
+    transform: translateY(-23px);
+} 
+.endtask-imgg img
+{ background-color: white;
+    width: 100%;
+     border-radius: 10px;
+     padding-block: 15px;
+     padding-inline: 8px;
+}
+img.hhh
+{
+  width: 60%;
+  margin-left: 40px;
+}
+img.www
+{
+ margin-left: 40px;
+}
+.endtask-text
+{
+    font-size: 14px;
+    font-weight: 400;
+} 
+.a3 :hover ,.a33 :hover
+{
+    background-color: #1877F2;
+}
+.twotext p:hover
+{
+    color:white;
+}
